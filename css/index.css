@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: aqua;
+    padding: 5px 30px;
+}
+header .h_text {
+    font-size: 14px;
+}
+main {
+    padding: 0 30px;
+}
+footer {
+    background-color: aqua;
+    padding: 5px 30px;
+    text-align: center;
+    margin-top: 100px;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    margin-top: 30px;
+}
+.content {
+    width: 700px;
+    margin: 50px auto 0;
+}
+h2 {
+    font-size: 28px;
+    border-left: 5px solid red;
+    padding-left: 10px;
+    margin-top: 30px;
+}
+.hobbyTable {
+    margin-top: 20px;
+}
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-top: 1px solid #d3d1d1;
+}
+.item:last-of-type {
+    border-bottom: 1px solid #d3d1d1;
+}
+.item .title {
+    width: 300px;
+}
+
+.item .text {
+    width: calc(100% - 300px);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+@media (max-width: 767.98px) {
+    header {
+        padding: 5px 10px;
+    }
+    main {
+        padding: 0 10px;
+    }
+    footer {
+        padding: 5px 10px;
+        margin-top: 50px;
+    }
+    h1 {
+        font-size: 30px;
+        margin-top: 20px;
+    }
+    .content {
+        width: 100%;
+        margin: 30px auto 0;
+    }
+    h2 {
+        font-size: 20px;
+        border-left: 3px solid red;
+        padding-left: 8px;
+        margin-top: 20px;
+    }
+    .hobbyTable {
+        margin-top: 20px;
+    }
+    .item {
+        display: block;
+    }
+    .item .title {
+        width: 100%;
+    }
+    .item .text {
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.5;
+        margin-top: 5px;
+    }
+}
